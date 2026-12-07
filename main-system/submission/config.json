@@ -1,0 +1,28 @@
+{
+  "_about": "Steering config per (model, track). Strength is k * (mu_target - mu_source) at one layer; window N steers the prompt plus the first N generated tokens. 'fallback' is the same track without the window. Scores are track LSS on questions 0-49, all pairs (see README).",
+  "meta-llama/Llama-3.1-8B-Instruct": {
+    "t1": {
+      "status": "final: LSS 0.948 (native-prompt ceiling 0.987)",
+      "default": {"kind": "raw", "layer": 16, "k": 0.75, "window": null}
+    },
+    "t2": {
+      "status": "final: LSS 0.869 (no-window fallback 0.825, ceiling 0.953)",
+      "default": {"kind": "raw", "layer": 16, "k": 1.0, "window": 16},
+      "fallback": {"kind": "raw", "layer": 16, "k": 0.75, "window": null}
+    },
+    "t3": {"status": "in progress, not part of this submission"},
+    "bonus": {"status": "in progress, not part of this submission"}
+  },
+  "CohereLabs/tiny-aya-global": {
+    "t1": {
+      "status": "final: LSS 0.981 (ceiling 0.990)",
+      "default": {"kind": "raw", "layer": 12, "k": 1.0, "window": null}
+    },
+    "t2": {
+      "status": "final: LSS 0.962 (ceiling 0.995)",
+      "default": {"kind": "raw", "layer": 12, "k": 1.0, "window": null}
+    },
+    "t3": {"status": "in progress, not part of this submission"},
+    "bonus": {"status": "in progress, not part of this submission"}
+  }
+}

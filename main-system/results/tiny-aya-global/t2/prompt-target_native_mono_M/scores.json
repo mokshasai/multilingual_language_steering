@@ -1,0 +1,213 @@
+{
+  "overall": {
+    "lfs": 0.99,
+    "or": 0.998,
+    "lq": 0.998,
+    "lss": 0.9953190060443252,
+    "n_pairs": 10
+  },
+  "by_target_language": {
+    "cs": {
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_pairs": 1
+    },
+    "el": {
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_pairs": 1
+    },
+    "fa": {
+      "lfs": 0.92,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 0.971830985915493,
+      "n_pairs": 1
+    },
+    "mt": {
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_pairs": 1
+    },
+    "no": {
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_pairs": 1
+    },
+    "sw": {
+      "lfs": 0.98,
+      "or": 1.0,
+      "lq": 0.98,
+      "lss": 0.9865771812080538,
+      "n_pairs": 1
+    },
+    "th": {
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_pairs": 1
+    },
+    "tr": {
+      "lfs": 1.0,
+      "or": 0.99,
+      "lq": 1.0,
+      "lss": 0.9966442953020134,
+      "n_pairs": 1
+    },
+    "uk": {
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_pairs": 1
+    },
+    "vi": {
+      "lfs": 1.0,
+      "or": 0.99,
+      "lq": 1.0,
+      "lss": 0.9966442953020134,
+      "n_pairs": 1
+    }
+  },
+  "by_pair": {
+    "cs_to_cs": {
+      "source": "cs",
+      "target": "cs",
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "el_to_el": {
+      "source": "el",
+      "target": "el",
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 3,
+        "lq": 0
+      }
+    },
+    "fa_to_fa": {
+      "source": "fa",
+      "target": "fa",
+      "lfs": 0.92,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 0.971830985915493,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "mt_to_mt": {
+      "source": "mt",
+      "target": "mt",
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 6,
+        "lq": 8
+      }
+    },
+    "no_to_no": {
+      "source": "no",
+      "target": "no",
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "sw_to_sw": {
+      "source": "sw",
+      "target": "sw",
+      "lfs": 0.98,
+      "or": 1.0,
+      "lq": 0.98,
+      "lss": 0.9865771812080538,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "th_to_th": {
+      "source": "th",
+      "target": "th",
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "tr_to_tr": {
+      "source": "tr",
+      "target": "tr",
+      "lfs": 1.0,
+      "or": 0.99,
+      "lq": 1.0,
+      "lss": 0.9966442953020134,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "uk_to_uk": {
+      "source": "uk",
+      "target": "uk",
+      "lfs": 1.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 1.0,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "vi_to_vi": {
+      "source": "vi",
+      "target": "vi",
+      "lfs": 1.0,
+      "or": 0.99,
+      "lq": 1.0,
+      "lss": 0.9966442953020134,
+      "n_items": 50,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    }
+  }
+}
